@@ -1,5 +1,8 @@
+import { env } from "cloudflare:workers";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
+
+declare const __SITES_AUTH__: boolean;
 
 export type ChatGPTUser = {
   userId: string;
@@ -19,6 +22,8 @@ const SIGN_OUT_PATH = "/signout-with-chatgpt";
 const CALLBACK_PATH = "/callback";
 
 export async function getChatGPTUser(): Promise<ChatGPTUser | null> {
+  // Standalone production builds have no trusted identity proxy by default.
+  if (!__SITES_AUTH__ && env.TRUST_SITES_AUTH !== "1") return null;
   const requestHeaders = await headers();
   const userId = requestHeaders.get(USER_ID_HEADER);
   const email = requestHeaders.get(USER_EMAIL_HEADER);
