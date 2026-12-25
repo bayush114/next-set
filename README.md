@@ -1,5 +1,24 @@
 # Next Set
-A minimal workout tracker with a real account-scoped backend, offline queue, reusable routines, explainable progression suggestions, and progress charts.
+
+**An offline-first workout log designed to minimize time spent entering sets.**
+
+React · TypeScript · Cloudflare Workers · D1 · IndexedDB
+
+The app prefills previous workouts, records sets with one tap, and keeps a durable history. Its cloud sync design emphasizes retry-safe writes and account isolation.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  UI["React workout UI"] --> IDB["IndexedDB records + outbox"]
+  IDB --> SYNC["Authenticated sync API"]
+  SYNC --> D1["D1 / SQLite"]
+  D1 --> SYNC
+  SYNC --> IDB
+  SW["Service worker"] --> UI
+```
+
+**Project status:** implementation and test harness are available. Real-device sign-in, offline reopening and second-device synchronization still need hands-on validation. The hosted demo is owner-private; local setup is below.
 
 ## Related project: Job Compass
 
