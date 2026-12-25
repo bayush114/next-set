@@ -31,7 +31,7 @@ flowchart LR
 
 ## Related project: Job Compass
 
-[Job Compass](https://github.com/bayush114/New_Chat_Repo) now has its own repository. It tracks applications and interviews, ranks postings, and imports Greenhouse, Lever and Ashby feeds. See its [Docker and browser checks](https://github.com/bayush114/New_Chat_Repo/actions/runs/51858815054).
+[Job Compass](https://github.com/bayush114/job-compass) now has its own repository. It tracks applications and interviews, ranks postings, and imports Greenhouse, Lever and Ashby feeds. See its [Docker and browser checks](https://github.com/bayush114/job-compass/actions/runs/51858815054).
 
 ## Features
 - Prefilled sets and one-tap completion, with editable weights and reps.
