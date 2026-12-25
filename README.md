@@ -1,6 +1,10 @@
 # Next Set
 A minimal workout tracker with a real account-scoped backend, offline queue, reusable routines, explainable progression suggestions, and progress charts.
 
+## Related project: Job Compass
+
+[Job Compass](https://github.com/bayush114/next-set/tree/job-compass) is a separate single-user job-search application built with React, TypeScript, FastAPI, SQLAlchemy and PostgreSQL. It tracks applications and interviews, ranks postings with explainable rules, deduplicates public Greenhouse job feeds, and captures public recruiter-post evidence. Its code, setup instructions, screenshots and tests are on the `job-compass` branch, not in this workout tracker. The Docker/PostgreSQL deployment and live search-provider coverage still require deployment-side verification.
+
 ## Features
 - Prefilled sets and one-tap completion, with editable weights and reps.
 - Saved routines plus optional Push/Pull/Legs starting templates.
