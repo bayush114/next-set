@@ -1,5 +1,7 @@
 # Next Set
 
+[![Next Set CI](https://github.com/bayush114/next-set/actions/workflows/next-set.yml/badge.svg)](https://github.com/bayush114/next-set/actions/workflows/next-set.yml)
+
 **An offline-first workout log designed to minimize time spent entering sets.**
 
 React · TypeScript · Cloudflare Workers · D1 · IndexedDB
@@ -19,6 +21,13 @@ flowchart LR
 ```
 
 **Validation scope** — Playwright exercises a built Worker with local D1, a service worker and isolated browser contexts. The test accounts are synthetic. Hosted sign-in and physical phone behavior still require hands-on validation.
+
+<details>
+<summary>Offline history on a phone-sized screen</summary>
+
+<img src="docs/offline-history.jpg" width="300" alt="A synthetic workout in offline history with one pending upload">
+
+</details>
 
 ## Related project: Job Compass
 
